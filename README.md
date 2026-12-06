@@ -1,8 +1,18 @@
 ![license](https://img.shields.io/badge/license-BSD%202--Clause-blue)
 
-# Helix Plugins
+# soda_bobinski's Helix Plugins
 
 A collection of plugins I've written for [Helix](https://github.com/NebulousCloud/helix). These are the ones I'm comfortable open-sourcing, the rest I'm either deliberately gatekeeping (not sorry) or are too dependent on API only available in forks of Helix that aren't public.
+
+<details>
+<summary><strong>Ragdoll PAC3 Fix</strong></summary>
+<br>
+  
+> This plugin parents your loaded PAC3 to your ragdoll, whether it be the Helix ragdoll or the vanilla gmod death ragdoll.
+><img width="636" height="515" alt="imawwgge" src="https://github.com/user-attachments/assets/112f66e1-6207-4e1d-b839-67efb6eaa576" />
+><img width="477" height="448" alt="imawwge" src="https://github.com/user-attachments/assets/349313b7-d8de-44ec-8508-c588c828dabc" />
+
+</details>
 
 ## License
 
